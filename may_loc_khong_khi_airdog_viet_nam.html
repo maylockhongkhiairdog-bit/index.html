@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu về Airdog - Máy lọc không khí công nghệ TPA</title>
+    <meta name="description" content="Airdog USA Inc - Máy lọc không khí công nghệ TPA tiên tiến, lọc các hạt bụi nhỏ đến 0.0146 micron, tiêu diệt vi khuẩn 99.02%">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            margin: -20px -20px 40px -20px;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            font-weight: 300;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section h2 {
+            color: #0099da;
+            font-size: 1.2em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #0099da;
+            position: relative;
+        }
+        
+        .section h2:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -3px;
+            width: 50px;
+            height: 3px;
+            background-color: #764ba2;
+        }
+        
+        .section h3 {
+            color: #34495e;
+            font-size: 1.1em;
+            margin: 25px 0 15px 0;
+            font-weight: bold;
+        }
+        
+        .section p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+            border-left: 5px solid #0099da;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .feature-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-top: 4px solid #0099da;
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .certifications {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        
+        .certifications h3 {
+            color: #e74c3c;
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 1.5em;
+        }
+        
+        .cert-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .cert-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #27ae60;
+        }
+        
+        .cert-item strong {
+            color: #2c3e50;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 30px 0;
+            padding: 30px;
+            background: linear-gradient(135deg, #0099da 0%, #00aae7 100%);
+            border-radius: 10px;
+            color: white;
+        }
+        
+        .stat-item {
+            text-align: center;
+            margin: 10px;
+        }
+        
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+        
+        .technology-box {
+            background: linear-gradient(135deg, #ffeaa7 0%, #fab1a0 100%);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+            text-align: center;
+        }
+        
+        .technology-box h3 {
+            color: #2d3436;
+            margin-bottom: 15px;
+        }
+        
+        .cta-section {
+            background: linear-gradient(135deg, #00b894 0%, #00cec9 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+        .cta-section h2 {
+            border: none;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .cta-section h2:before {
+            display: none;
+        }
+        
+        a {
+            color: #0099da;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        .image-caption {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .image-caption img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .image-caption figcaption {
+            font-style: italic;
+            color: #666;
+            margin-top: 8px;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .stats {
+                flex-direction: column;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .intro-text {
+            font-size: 1.1em;
+            color: #555;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #0099da;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Giới thiệu</h1>
+        </div>
+
+        <div class="section">
+            <h2>1. CÂU CHUYỆN VỀ AIRDOG</h2>
+            <p>Airdog USA Inc. là công ty được thành lập bởi một nhóm các chuyên gia công nghệ và doanh nhân đến từ Thung lũng Silicon vào năm 2007. Người sáng lập Dr.Ran của chúng tôi được truyền cảm hứng từ Steve Jobs với việc theo đuổi sự hoàn hảo và câu chuyện đầy cảm hứng của kỹ sư huyền thoại Nikola Tesla. Vốn là một kỹ sư nhạy bén, cùng với niềm đam mê bên trong đã thôi thúc anh tạo ra một loại máy lọc không khí "khác biệt" khi xét đến tình trạng ô nhiễm không khí toàn cầu ngày càng gia tăng và những hạn chế của bộ lọc HEPA. Với ý nghĩ này, chúng tôi đã tạo ra máy lọc không khí <a href="https://airdog.vn/">thương hiệu Airdog</a> của mình</p>
+        </div>
+
+        <div class="section">
+            <h2>2. SỨ MỆNH</h2>
+            <p>Sứ mệnh của chúng tôi không gì khác hơn, đó chính là giúp mọi người trên khắp địa cầu này có thể hít thở một bầu không khí trong lành ở ngay không gian sống của mình mỗi ngày. Và chính các sản phẩm <a href="https://airdog.vn/collections/may-loc-khong-khi" target="_blank" rel="noopener">máy lọc không khí</a> của Airdog sẽ là phương tiện giúp chúng tôi thực hiện được kế hoạch này.</p>
+            
+            <p>Về phía chúng tôi, sẽ có trách nhiệm không ngừng cải tiến sản phẩm cả về công nghệ lẫn tính năng, sự tiện ích…; để mỗi một chiếc máy lọc không khí được trao đến tay khách hàng đều là một sản phẩm có hiệu suất làm sạch không khí cao, mang đến chất lượng không khí thuần khiết và trong lành cho không gian sống của mọi người, ở mọi quốc gia trên khắp thế giới.</p>
+            
+            <p>Tuy nhiên, để chúng tôi đem được nhiều không gian sống với không khí trong lành đến được với nhiều người hơn trên khắp thế giới. Chúng tôi nhiệt liệt chào đón tất cả khách hàng và các đối tác trên khắp toàn cầu, có cùng tầm nhìn hợp tác với chúng tôi.</p>
+        </div>
+
+        <div class="section">
+            <h2>3. SẢN PHẨM ĐEM ĐẾN</h2>
+            
+            <div class="technology-box">
+                <h3>Công nghệ TPA tiên tiến vượt trội</h3>
+                <p>Lọc sạch các chất ô nhiễm trong không khí với kích thước nhỏ đến <strong>0.0146 micron</strong></p>
+            </div>
+
+            <p>Airdog tự hào giới thiệu sản phẩm máy lọc không khí được sử dụng <a href="https://airdog.vn/cong-nghe-tpa">công nghệ TPA</a> tiên tiến vượt trội trên thế giới. Công nghệ tiện tiến này giúp Airdog có thể phát hiện và tiêu diệt, lọc sạch các chất ô nhiễm trong không khí với kích thước nhỏ đến 0.0146 micron. Những chất ô nhiễm này chính là khói, bụi mịn, là vi khuẩn, vi rút mà mắt thường chúng ta không thể nhìn thấy được. Nhưng những chất này lại là tác nhân gây ra ảnh hưởng rất nghiêm trọng khi tiến vào các cơ quan trong cơ thể chúng ta.</p>
+
+            <p>Điểm đặc biệt khiến máy lọc không khí Airdog khác biệt hoàn toàn với các sản phẩm máy lọc không khí truyền thống khác trên thị trường thời điểm hiện tại. Đó chính là, Airdog sử dụng một bộ lọc có thể vệ sinh, thậm chí có thể sử dụng vĩnh viễn, trọn đời mà chất lượng lọc sạch không hề thay đổi. Điểm này, giúp người tiêu dùng tiết kiệm được rất nhiều chi phí khi vận hành máy trong một khoảng thời gian dài.</p>
+
+            <p>Không chỉ giúp tiết kiệm chi phí vận hành hơn so với các loại máy lọc không khí sử dụng công nghệ truyền thống như Hepa, phải thải bỏ bộ lọc cũ và thay bộ lọc mới định kỳ, mà còn bảo vệ môi trường.</p>
+        </div>
+
+        <div class="section">
+            <h2>4. AIRDOG ĐƯỢC CHỨNG NHẬN TIÊU DIỆT VI KHUẨN VÀ NHIỀU GIẤY CHỨNG NHẬN LIÊN QUAN</h2>
+            
+            <h3>4.1. Chứng nhận tiêu diệt vi khuẩn</h3>
+            <p>Vào năm 2021, thời điểm đại dịch trở thành một thảm họa nghiêm trọng ảnh hưởng lớn đến toàn cầu. Thiết bị lọc không khí Airdog X5 đã được chứng nhận tiêu diệt vi khuẩn bởi Đại học Democritus danh tiếng của Thrace, Hoa Kỳ.</p>
+
+            <p>Sau quá trình thử nghiệm lâm sàng kỹ lưỡng, những người thử nghiệm sản phẩm đã rất ấn tượng với khả năng đột phá của Airdog trong việc loại bỏ mầm bệnh trong không khí. Trên thực tế khả năng lọc không khí của sản phẩm rất hiệu quả, chúng có khả năng tiêu diệt vi khuẩn đến 99,02% trong tất cả các tình huống thử nghiệm.</p>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-number">99.02%</span>
+                    <span class="stat-label">Tiêu diệt vi khuẩn</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">0.0146</span>
+                    <span class="stat-label">Micron lọc được</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">FDA</span>
+                    <span class="stat-label">Chứng nhận quốc tế</span>
+                </div>
+            </div>
+
+            <p>Kết quả của sản phẩm này trong dữ liệu thử nghiệm được thực hiện bởi một phòng thí nghiệm an toàn sinh học, tuân thủ chính phủ độc lập tại Đại học Democritus Of Thrace, được xếp hạng trong 10 trường đại học hàng đầu ở Hy Lạp, Liên minh Châu Âu.</p>
+
+            <figure class="image-caption">
+                <img src="https://airdog.vn/wp-content/uploads/2023/06/tai-xuong-15-compressed.jpg" alt="Máy lọc không khí Airdog diệt vi khuẩn" width="1070" height="817">
+                <figcaption>Máy lọc không khí Airdog diệt vi khuẩn</figcaption>
+            </figure>
+
+            <p>Tự hào hơn cả, Airdog cũng là một trong số ít những nhãn hàng sở hữu chứng nhận quốc tế FDA, một chứng nhận do Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ trực tiếp kiểm nghiệm và chứng nhận, đảm bảo rằng Airdog đã được kiểm tra và đáp ứng toàn diện các tiêu chuẩn an toàn, hiệu quả và chất lượng.</p>
+
+            <p>Chứng nhận FDA thường được yêu cầu để chứng minh rằng, đây là sản phẩm đủ điều kiện xuất khẩu vào các thị trường lớn như Hoa Kỳ, Nhật Bản, Singapore... và các quốc gia tiên tiến khác.</p>
+
+            <h3>4.2. Các chứng nhận toàn cầu của Airdog</h3>
+            
+            <div class="certifications">
+                <h3>Chứng nhận quốc tế</h3>
+                <div class="cert-list">
+                    <div class="cert-item">
+                        <strong>Chứng nhận TÜV (Technischer Überwachungsverein trong tiếng Đức, có nghĩa là Hiệp hội kiểm tra kỹ thuật)</strong>
+                        + Tiêu huỷ PM 2.5 đến 185,4 Feet 3/phút.<br>
+                        + Mức phát thải ozone < 0,01 PPM/phút – Không thể phát hiện.
+                    </div>
+                    
+                    <div class="cert-item">
+                        <strong>Chứng nhận CVC</strong>
+                        Đo lường 219,5 Feet³/phút (CFM)
+                    </div>
+                    
+                    <div class="cert-item">
+                        <strong>Chứng nhận SGS</strong>
+                        + Loại bỏ Formaldehyde Lên đến 99,1%.<br>
+                        + Loại bỏ Chất dễ bay hơi Lên đến 99,1%.<br>
+                        + Loại bỏ PM 2.5 Lên đến 99,9%.
+                    </div>
+                    
+                    <div class="cert-item">
+                        <strong>Chứng nhận ETL Intertek</strong>
+                        Mức phát thải ozone 0,028 PPM.
+                    </div>
+                    
+                    <div class="cert-item">
+                        <strong>Chứng nhận SQEP</strong>
+                        Loại bỏ Formaldehyde 72,9 Feet³/phút.
+                    </div>
+                    
+                    <div class="cert-item">
+                        <strong>Chứng nhận CNAT</strong>
+                        Hiệu suất lọc các hạt có kích thước ≥0.0146micron.
+                    </div>
+                    
+                    <div class="cert-item">
+                        <strong>Chứng nhận GT</strong>
+                        Hiệu suất loại bỏ virus cúm H3N2 lên đến 99,9% trong vòng 1 giờ.
+                    </div>
+                </div>
+            </div>
+
+            <figure class="image-caption">
+                <img src="https://airdog.vn/wp-content/uploads/2023/06/banner_chungnhan_airdog-1.jpg" alt="Các chứng nhận quốc tế của máy lọc không khí Airdog" width="1070" height="817">
+                <figcaption>Các chứng nhận quốc tế của máy lọc không khí Airdog</figcaption>
+            </figure>
+
+            <p>Là dòng sản phẩm làm sạch không khí công nghệ mới đến từ Thung Lũng Silicon. Máy lọc không khí Airdog sở hữu khá nhiều chứng nhận toàn cầu như SGS, TUV, Intertek, SQEP, Đại học Democritus of Thrace Hoa Kỳ… chứng nhận cho khả năng lọc không khí hiệu quả, an toàn và cần thiết để sử dụng trong các không gian sinh hoạt, bảo vệ người tiêu dùng trước những nguồn không khí không lành mạnh ảnh hưởng đến sức khỏe.</p>
+
+            <p>Với những thành tựu mà Airdog đã và đang đạt được, chúng tôi vô cùng cảm ơn và trân trọng sự lựa chọn và tin yêu mà quý khách hàng, đối tác dành trọn cho chúng tôi. Mọi thắc mắc cần được giải đáp liên quan đến Hãng và các sản phẩm đến từ Hãng, quý khách hàng vui lòng <a href="https://airdog.vn/lien-he">liên hệ</a> cho chúng tôi qua thông tin sau để được hỗ trợ tư vấn và giải đáp cụ thể nhất.</p>
+        </div>
+    </div>
+</body>
+</html>
